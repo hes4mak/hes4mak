@@ -93,34 +93,7 @@ Building reliable infrastructure, automating everything, and learning every day.
 
 ---
 
-## 🧱 Building With
 
-```text
-Infrastructure
-├── Linux
-├── Docker
-├── Kubernetes
-├── Terraform
-└── Ansible
-
-Automation
-├── CI/CD
-├── GitOps
-├── ArgoCD
-└── Infrastructure as Code
-
-Observability
-├── Prometheus
-├── Grafana
-├── Loki
-└── ELK Stack
-
-Cloud & Networking
-├── AWS
-├── Cloudflare
-├── Nginx
-└── Traefik
-```
 
 <br>
 
