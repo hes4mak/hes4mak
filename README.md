@@ -88,7 +88,7 @@ Building reliable infrastructure, automating everything, and learning every day.
 * 🏗️ Infrastructure as Code and automation
 * 📈 Observability and distributed systems
 
----
+
 
 
 ---
@@ -129,4 +129,4 @@ Cloud & Networking
 > "Automate everything that should not be done manually."
 
 </div>
-```
+
