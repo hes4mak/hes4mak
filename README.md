@@ -1,6 +1,6 @@
 <div align="center">
 
-<a href="https://www.linkedin.com/in/hesam-akbarzadeh">
+<a href="https://www.linkedin.com/in/hesam-akbarzadeh-22194b22b">
   <img src="https://img.shields.io/badge/LinkedIn-Hesam%20Akbarzadeh-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
 </a>
 &nbsp;
