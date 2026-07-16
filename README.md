@@ -90,13 +90,6 @@ Building reliable infrastructure, automating everything, and learning every day.
 
 ---
 
-## 📦 GitHub Statistics
-
-<div align="center">
-
-<img src="https://github-readme-stats.vercel.app/api?username=hes4mak&show_icons=true&hide=stars,commits,prs,issues,contribs&hide_rank=true&theme=dark&border_radius=0"/>
-
-</div>
 
 ---
 
