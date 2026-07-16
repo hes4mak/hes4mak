@@ -1,4 +1,3 @@
-````markdown
 <div align="center">
 
 <a href="https://www.linkedin.com/in/hesam-akbarzadeh">
@@ -20,27 +19,6 @@ Building reliable infrastructure, automating everything, and learning every day.
 </p>
 
 </div>
-
----
-
-## 🚀 About Me
-
-```yaml
-name: Hesam
-role: DevOps Engineer
-focus:
-  - Infrastructure
-  - Automation
-  - Cloud Computing
-  - Platform Engineering
-  - Observability
-  - Distributed Systems
-
-currently_learning:
-  - AWS Cloud
-  - Infrastructure Engineering
-  - Production-Ready Environments
-````
 
 * 🏗️ Building production-ready infrastructure and environments
 * ⚙️ Automating repetitive tasks and infrastructure workflows
