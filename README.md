@@ -28,7 +28,7 @@ Building reliable infrastructure, automating everything, and learning every day.
 
 ---
 
-## 🛠️ Core Technologies
+##  Core Technologies
 
 ###  Infrastructure & Platform
 
@@ -80,7 +80,7 @@ Building reliable infrastructure, automating everything, and learning every day.
 
 ---
 
-## 🎯 Current Focus
+##  Current Focus
 
 *  Building production-ready environments
 *  Learning AWS Cloud & Infrastructure
