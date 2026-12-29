@@ -20,11 +20,11 @@ Building reliable infrastructure, automating everything, and learning every day.
 
 </div>
 
-* 🏗️ Building production-ready infrastructure and environments
-* ⚙️ Automating repetitive tasks and infrastructure workflows
-* ☁️ Learning and improving my AWS Cloud knowledge
-* 🔧 Exploring Platform Engineering and modern DevOps practices
-* 📊 Interested in Observability, Reliability, and Distributed Systems
+*  Building production-ready infrastructure and environments
+*  Automating repetitive tasks and infrastructure workflows
+*  Learning and improving my AWS Cloud knowledge
+*  Exploring Platform Engineering and modern DevOps practices
+*  Interested in Observability, Reliability, and Distributed Systems
 
 ---
 
